@@ -388,7 +388,7 @@ fn patch_operation(
             &method_name,
             &api_params,
             &req_body_type,
-            &res_body_type,
+            res_body_type,
         ));
 }
 
@@ -468,7 +468,7 @@ pub fn bora(attr: BoraApi, item: DeriveInput) -> TokenStream {
             acc
         });
 
-    let ts = quote! {
+    quote! {
         use deboa::{response::DeboaResponse, Result as VamoResult};
         #imports
 
@@ -488,7 +488,5 @@ pub fn bora(attr: BoraApi, item: DeriveInput) -> TokenStream {
 
             #struct_impl
         }
-    };
-
-    TokenStream::from(ts)
+    }
 }

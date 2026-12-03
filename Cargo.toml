@@ -12,6 +12,9 @@ description = "Macros for quick client development using vamo"
 keywords = ["compiler-plugin", "macros", "resources", "http", "rest"]
 publish = true
 
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(tarpaulin)'] }
+
 [features]
 default = ["json"]
 
