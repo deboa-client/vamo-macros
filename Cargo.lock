@@ -1362,7 +1362,7 @@ dependencies = [
 
 [[package]]
 name = "vamo-macros"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "deboa",
  "deboa-extras 0.2.0",
