@@ -27,8 +27,8 @@ msgpack = ["deboa-extras/msgpack"]
 proc-macro = true
 
 [dependencies]
-deboa = { version = "0.1.5" }
-deboa-extras = { version = "0.1.1", optional = true }
+deboa = { version = "0.1.8" }
+deboa-extras = { version = "0.2.0", optional = true }
 proc-macro2 = "1.0.103"
 serde = { version = "1.0.228" }
 syn = { version = "3.0", features = ["full"] }
@@ -40,4 +40,4 @@ pluralizer = "0.6.0"
 
 [dev-dependencies]
 trybuild = "1.0.111"
-deboa-extras = { version = "0.1.1" }
+deboa-extras = { version = "0.2.0" }
