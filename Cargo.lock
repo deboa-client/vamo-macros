@@ -137,30 +137,6 @@ dependencies = [
 
 [[package]]
 name = "deboa-extras"
-version = "0.1.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "31d35b6cecc6e15cd74af8989f2373ee22ad98890ee0016634616ab7111c3002"
-dependencies = [
- "bytes",
- "deboa",
- "futures",
- "http",
- "hyper",
- "hyper-body-utils",
- "log",
- "mime_typed",
- "pin-project-lite",
- "rmp-serde",
- "serde",
- "serde-xml-rust",
- "simd-json",
- "tackle",
- "thiserror 2.0.21",
- "url",
-]
-
-[[package]]
-name = "deboa-extras"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6c99a4a25fae1a2e30395bd7f0a93f74dc4386acdf39da582a27f27f4d2aa119"
@@ -1349,12 +1325,12 @@ dependencies = [
 
 [[package]]
 name = "vamo"
-version = "0.1.2"
+version = "0.1.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c0dfce6be9833d01f25ade77baa272667103de850dfa09716d6a64f3d42e8cf6"
+checksum = "6c9e99f7c6fac37f04fff9da395afc298bd823363a94bb08ad8c9bd02b80fb72"
 dependencies = [
  "deboa",
- "deboa-extras 0.1.1",
+ "deboa-extras",
  "http",
  "serde",
  "url",
@@ -1365,7 +1341,7 @@ name = "vamo-macros"
 version = "0.1.3"
 dependencies = [
  "deboa",
- "deboa-extras 0.2.0",
+ "deboa-extras",
  "pluralizer",
  "proc-macro2",
  "quote",
