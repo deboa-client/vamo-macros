@@ -137,30 +137,6 @@ dependencies = [
 
 [[package]]
 name = "deboa-extras"
-version = "0.1.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "31d35b6cecc6e15cd74af8989f2373ee22ad98890ee0016634616ab7111c3002"
-dependencies = [
- "bytes",
- "deboa",
- "futures",
- "http",
- "hyper",
- "hyper-body-utils",
- "log",
- "mime_typed",
- "pin-project-lite",
- "rmp-serde",
- "serde",
- "serde-xml-rust",
- "simd-json",
- "tackle",
- "thiserror 2.0.21",
- "url",
-]
-
-[[package]]
-name = "deboa-extras"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6c99a4a25fae1a2e30395bd7f0a93f74dc4386acdf39da582a27f27f4d2aa119"
@@ -954,9 +930,9 @@ checksum = "9774ba4a74de5f7b1c1451ed6cd5285a32eddb5cccb8cc655a4e50009e06477f"
 
 [[package]]
 name = "serde"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba"
+checksum = "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9"
 dependencies = [
  "serde_core",
  "serde_derive",
@@ -975,18 +951,18 @@ dependencies = [
 
 [[package]]
 name = "serde_core"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48"
+checksum = "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28"
 dependencies = [
  "serde_derive",
 ]
 
 [[package]]
 name = "serde_derive"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348"
+checksum = "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1277,9 +1253,9 @@ checksum = "e421abadd41a4225275504ea4d6566923418b7f05506fbc9c0fe86ba7396114b"
 
 [[package]]
 name = "trybuild"
-version = "1.0.126"
+version = "1.0.127"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d932f611d53bd71afb08d2776f4cc9cac7903aabe5263a3dded47198f6a84194"
+checksum = "4cffd62fb9c4de6cf29d1245b175a02a0e758731e63dec0eaaf25c5ad78fe259"
 dependencies = [
  "glob",
  "serde",
@@ -1349,12 +1325,12 @@ dependencies = [
 
 [[package]]
 name = "vamo"
-version = "0.1.2"
+version = "0.1.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c0dfce6be9833d01f25ade77baa272667103de850dfa09716d6a64f3d42e8cf6"
+checksum = "6c9e99f7c6fac37f04fff9da395afc298bd823363a94bb08ad8c9bd02b80fb72"
 dependencies = [
  "deboa",
- "deboa-extras 0.1.1",
+ "deboa-extras",
  "http",
  "serde",
  "url",
@@ -1365,7 +1341,7 @@ name = "vamo-macros"
 version = "0.1.3"
 dependencies = [
  "deboa",
- "deboa-extras 0.2.0",
+ "deboa-extras",
  "pluralizer",
  "proc-macro2",
  "quote",
